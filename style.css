@@ -1,0 +1,53 @@
+body {
+	margin: 0;
+	padding: 0;
+}
+.hero {
+	background-color: #4CAF50;
+	color: white;
+	padding: 40px;
+	text-align: center;
+}
+.navbar {
+	margin-top: 20px;
+}
+.navbar a {
+	margin: 0 10px;
+	color: white;
+	text-decoration: none;
+}
+
+.section {
+	padding: 40px;
+	text-align: center;
+}
+
+button {
+	padding: 10px 20px;
+	background-color: #4CAF50;
+	border: none;
+	color: white;
+	cursor: pointer;
+}
+@media (max-width: 600px) {
+	.navbar {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+}
+
+.navbar a:hover {
+	background-color: #45a049;
+}
+.section h2:hover{
+	color:#4CAF50;
+}
+.section p:hover{
+	font-style:italic;
+}
+
+.hero h1:hover{
+	letter-spacing: 2px;
+}
+	
